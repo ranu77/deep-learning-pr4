@@ -1,4 +1,4 @@
-# Deep Learning — Practical 5 (`DL_PR5`): Sentiment Analysis with RNN, LSTM, and GRU
+# Deep Learning — Practical 5 (`PR4`): Sentiment Analysis with RNN, LSTM, and GRU
 
 ## 1. Project Overview
 
